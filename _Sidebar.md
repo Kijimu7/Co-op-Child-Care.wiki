@@ -1,5 +1,4 @@
-## Timeline
-***
+# Timeline
 
 * [Week 0](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-0)
 * [Week 1](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-1-(October-16%EF%BD%9E22))
