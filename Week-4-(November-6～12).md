@@ -1,1 +1,1 @@
-* 
+* Create + button on the top left on the main page. The button allows user to create the their profile and profile page will show up on main page. 
