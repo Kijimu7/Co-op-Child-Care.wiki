@@ -7,7 +7,6 @@
 * [Week 4](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-4-(November-6%EF%BD%9E12))
 * [Week 5](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-5-(November-13%EF%BD%9E19))
 * [Week 6](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-6-(November-20%EF%BD%9E26))
-* [Midterm](https://github.com/Kijimu7/Pay-it-forward/wiki/Midterm)
 * [Week 7-10](https://github.com/Kijimu7/Pay-it-forward/wiki/Weeks-7%EF%BD%9E10-(November-27%EF%BD%9EDecember-24))
 * [Week 11](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-11-(January-8%EF%BD%9E14))
 * [Week 12](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-12-(January-15%EF%BD%9E21))
