@@ -1,4 +1,4 @@
-### Timeline
+## Timeline
 ***
 
 * [Week 0](https://github.com/Kijimu7/Pay-it-forward/wiki/Week-0)
