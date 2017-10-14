@@ -1,1 +1,1 @@
-*Keep working on profile page.  The point section can store the user's point and there will be expiration date for the point.
+Keep working on profile page.  The point section can store the user's point and there will be expiration date for the point.
