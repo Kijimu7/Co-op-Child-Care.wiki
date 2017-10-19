@@ -1,3 +1,3 @@
 Finish up the website.
-Review.
+Review and fix bug.
 
